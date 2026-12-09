@@ -84,14 +84,6 @@
           ""
         ],
         [
-          "silk_edge_clearance|112500000|69500000|9edd4ee0-f4d4-4d61-b8c8-00d3b8bc88f8|77f46d30-578d-4128-b5f7-47d6ec95ffa1",
-          ""
-        ],
-        [
-          "silk_edge_clearance|114500000|69500000|9edd4ee0-f4d4-4d61-b8c8-00d3b8bc88f8|b80bac8d-0fb8-4107-8d17-a04e734956d0",
-          ""
-        ],
-        [
           "silk_over_copper|107100000|79125376|f0ec31d2-eb43-4dda-a8dd-5c60634491d0|00000000-0000-0000-0000-000000000000",
           ""
         ],
@@ -546,7 +538,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "board-v91.step",
+      "step": "board-v1.0.step",
       "svg": "",
       "vrml": ""
     },
